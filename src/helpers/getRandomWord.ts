@@ -1,0 +1,47 @@
+const words: string[] = [
+    'COMPUTADORA',
+    'AGUACATE',
+    'PAPAYA',
+    'VEHICULO',
+    'MONTAÑA',
+    'ESPAÑA',
+    'PIÑATA',
+    'CABAÑA',
+    'MUÑECA',
+    'PEQUEÑO',
+    'CAÑON',
+    'ARAÑA',
+    'NIÑO',
+    'SUEÑO',
+    'BICICLETA',
+    'TELEFONO',
+    'GUITARRA',
+    'ELEFANTE',
+    'VENTANA',
+    'MARIPOSA',
+    'CHOCOLATE',
+    'CABALLO',
+    'SOMBRERO',
+    'PINGUINO',
+    'ESCALERA',
+    'DINOSAURIO',
+    'MURCIELAGO',
+    'PARAGUAS',
+    'CASTILLO',
+    'GIRASOL',
+    'TIBURON',
+    'CUADERNO',
+    'VOLCAN',
+    'ARDILLA',
+    'LINTERNA',
+    'TORTUGA',
+    'COCODRILO',
+    'PIRAMIDE',
+    'JIRAFA',
+];
+
+export function getRandomWord () {
+
+    const randomIndex = Math.floor (Math.random () * words.length );
+    return words[randomIndex];
+}
